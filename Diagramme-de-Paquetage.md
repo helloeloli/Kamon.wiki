@@ -1,26 +1,4 @@
-```plantuml
-@startuml
-package Kamon {
-}
-
-package KamonDLL {
-}
-
-package Persistance {
-}
-
-package KamonCLI {
-}
-
-package Tests{
-}
-
-Kamon ..> KamonDLL : <<import>>
-Tests ..> KamonDLL : <<import>>
-KamonCLI ..> KamonDLL : <<import>>
-KamonDLL ..> Persistance : <<access>>
-@enduml
-```
+[![](https://img.plantuml.biz/plantuml/svg/SoWkIImgAStDuUKgI4pEJanFLV1EpCtFKwZcvQhbvK8JTV7nmP08I2qgpWIQafUSYbsJiuydXaH8Qd59CKmGOg6UdXt24Yi56vlCt8ByeX8xEruki6fy2k3s45834WQfGNOqI5bYSd9gSJ58cKDgNWemE000)](https://editor.plantuml.com/uml/SoWkIImgAStDuUKgI4pEJanFLV1EpCtFKwZcvQhbvK8JTV7nmP08I2qgpWIQafUSYbsJiuydXaH8Qd59CKmGOg6UdXt24Yi56vlCt8ByeX8xEruki6fy2k3s45834WQfGNOqI5bYSd9gSJ58cKDgNWemE000)
 
 ## Description :
 Le paquetage **Kamon** contient les **vues** de l'application.
